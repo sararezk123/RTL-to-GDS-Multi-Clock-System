@@ -1,0 +1,8 @@
+################################################
+#                                              #
+# Silicon Perspective, A Cadence Company       #
+# FirstEncounter Design Restore script         #
+#    for design session: /home/ahesham/Labs/system_pnr/pnr/SYSTEM_TOP_chip_finish.enc                     
+#                                              #
+################################################
+restoreDesign /home/ahesham/Labs/system_pnr/pnr/SYSTEM_TOP_chip_finish.enc.dat SYSTEM_TOP
