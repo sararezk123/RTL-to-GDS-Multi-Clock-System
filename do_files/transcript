@@ -1,0 +1,136 @@
+# Compile of SYS_CTRL.v was successful.
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:54:16 on Oct 06,2026
+# vlog -reportprogress 300 ../ALU/ALU.v ../ASYNC_FIFO/Async_FIFO.v ../ASYNC_FIFO/DF_sync.v ../ASYNC_FIFO/FIFO_MEM.v ../ASYNC_FIFO/FIFO_RD.v ../ASYNC_FIFO/FIFO_WR.v ../CLK_DIV/CLK_DIV.v ../CLK_GATE/CLK_GATE.v ../DATA_SYNC/DATA_SYNC.v ../MUX_CLKDIV/MUX_CLKDIV.v ../PULSE_GEN/PULSE_GEN.v ../REG_FILE/REG_File.v ../RST_SYNC/RST_SYNC.v ../SYS_CTRL/SYS_CTRL.v ../SYS_TOP/SYS_TOP.v ../SYS_TOP_tb/TOP_SYSTEM_TB.v ../UART_RX/DATA_SAMPLING.v ../UART_RX/DESERIALIZER.v ../UART_RX/EDGE_BIT_counter.v ../UART_RX/FSM_RX.v ../UART_RX/PARITY_CHECK.v ../UART_RX/STOP_CHECK.v ../UART_RX/STRT_CHECK.v ../UART_RX/UART_RX.v ../UART_TOP/UART_TOP.v ../UART_TX/FSM_TX.v ../UART_TX/MUX.v ../UART_TX/Parity_Calc.v ../UART_TX/Serializer.v ../UART_TX/UART_TX.v 
+# -- Compiling module ALU
+# -- Compiling module Async_FIFO
+# -- Compiling module DF_sync
+# -- Compiling module FIFO_MEM
+# -- Compiling module FIFO_RD
+# -- Compiling module FIFO_WR
+# -- Compiling module CLK_DIV
+# -- Compiling module CLK_GATE
+# -- Compiling module DATA_SYNC
+# -- Compiling module MUX_CLKDIV
+# -- Compiling module PULSE_GEN
+# -- Compiling module REG_File
+# -- Compiling module RST_SYNC
+# -- Compiling module SYS_CTRL
+# -- Compiling module SYSTEM_TOP
+# -- Compiling module SYSTEM_TOP_tb
+# -- Compiling module DATA_SAMPLING
+# -- Compiling module DESERIALIZER
+# -- Compiling module EDGE_BIT_counter
+# -- Compiling module FSM
+# -- Compiling module PARITY_CHECK
+# -- Compiling module STOP_CHECK
+# -- Compiling module STRT_CHECK
+# -- Compiling module UART_RX
+# -- Compiling module UART_TOP
+# -- Compiling module FSM_TX
+# -- Compiling module MUX
+# -- Compiling module Parity_Calc
+# -- Compiling module Serializer
+# -- Compiling module UART_TX
+# 
+# Top level modules:
+# 	SYSTEM_TOP_tb
+# End time: 00:54:16 on Oct 06,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.SYSTEM_TOP_tb 
+# Start time: 00:54:16 on Oct 06,2026
+# Loading work.SYSTEM_TOP_tb
+# Loading work.SYSTEM_TOP
+# Loading work.RST_SYNC
+# Loading work.CLK_DIV
+# Loading work.DATA_SYNC
+# Loading work.Async_FIFO
+# Loading work.FIFO_MEM
+# Loading work.DF_sync
+# Loading work.FIFO_WR
+# Loading work.FIFO_RD
+# Loading work.PULSE_GEN
+# Loading work.UART_TOP
+# Loading work.UART_TX
+# Loading work.Serializer
+# Loading work.FSM_TX
+# Loading work.Parity_Calc
+# Loading work.MUX
+# Loading work.UART_RX
+# Loading work.FSM
+# Loading work.DATA_SAMPLING
+# Loading work.EDGE_BIT_counter
+# Loading work.DESERIALIZER
+# Loading work.PARITY_CHECK
+# Loading work.STRT_CHECK
+# Loading work.STOP_CHECK
+# Loading work.REG_File
+# Loading work.SYS_CTRL
+# Loading work.ALU
+# Loading work.CLK_GATE
+# Loading work.MUX_CLKDIV
+# WARNING: No extended dataflow license exists
+# 
+# **************************************************
+# ******** CONFIGURATION 1: PRESCALE 32 ***********
+# *************** EVEN PARITY *********************
+# **************************************************
+# 
+# Starting Write with Configuration 1: PRESCALE 32, EVEN PARITY Test
+# Write Operation PASSED
+# Write Test Done
+# Starting Read with Configuration 1: PRESCALE 32, EVEN PARITY Test
+# Read Operation is succeeded with configurations PARITY_ENABLE=1 PARITY_TYPE=0 PRESCALE=32
+# Generated = 10100000010 , Expected = 10100000010
+# Read Test Done
+# Starting ALU WOP Test with Configuration 1: PRESCALE 32, EVEN PARITY Test
+# ALU Operation is succeeded
+# ALU Test WOP Done
+# Starting ALU WNOP Test with Configuration 1: PRESCALE 32, EVEN PARITY Test
+# ALU Operation is succeeded
+# ALU WNOP Test Done
+# 
+# **************************************************
+# ******** CONFIGURATION 2: PRESCALE 16 ***********
+# *************** EVEN PARITY *********************
+# **************************************************
+# 
+# Starting Write with Configuration 2: PRESCALE 16, EVEN PARITY Test
+# Write Operation PASSED
+# Write Test Done
+# Starting Read with Configuration 2: PRESCALE 16, EVEN PARITY Test
+# Read Operation is succeeded with configurations PARITY_ENABLE=1 PARITY_TYPE=0 PRESCALE=16
+# Generated = 11001000000 , Expected = 11001000000
+# Read Test Done
+# Starting ALU WOP Test with Configuration 2: PRESCALE 16, EVEN PARITY Test
+# ALU Operation is succeeded
+# ALU Test WOP Done
+# Starting ALU WNOP Test with Configuration 2: PRESCALE 16, EVEN PARITY Test
+# ALU Operation is succeeded
+# ALU WNOP Test Done
+# 
+# **************************************************
+# ******** CONFIGURATION 3: PRESCALE 8 ***********
+# *************** ODD PARITY *********************
+# **************************************************
+# 
+# Starting Write with Configuration 3: PRESCALE 8, ODD PARITY Test
+# Write Operation PASSED
+# Write Test Done
+# Starting Read with Configuration 3: PRESCALE 8, ODD PARITY Test
+# Read Operation is succeeded with configurations PARITY_ENABLE=1 PARITY_TYPE=1 PRESCALE= 8
+# Generated = 11000000000 , Expected = 11000000000
+# Read Test Done
+# Starting ALU WOP Test with Configuration 3: PRESCALE 8, ODD PARITY Test
+# ALU Operation is succeeded
+# ALU Test WOP Done
+# Starting ALU WNOP Test with Configuration 3: PRESCALE 8, ODD PARITY Test
+# ALU Operation is succeeded
+# ALU WNOP Test Done
+# ** Note: $stop    : ../SYS_TOP_tb/TOP_SYSTEM_TB.v(201)
+#    Time: 5475068658 ps  Iteration: 0  Instance: /SYSTEM_TOP_tb
+# Break in Module SYSTEM_TOP_tb at ../SYS_TOP_tb/TOP_SYSTEM_TB.v line 201
+# End time: 01:03:06 on Oct 06,2026, Elapsed time: 0:08:50
+# Errors: 0, Warnings: 2

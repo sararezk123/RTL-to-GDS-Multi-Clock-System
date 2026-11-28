@@ -1,0 +1,211 @@
+D:/Digital_IC_Diploma/System/UART_RX/EDGE_BIT_counter.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/UART_RX/EDGE_BIT_counter.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module EDGE_BIT_counter
+
+Top level modules:
+	EDGE_BIT_counter
+
+} {} {}} D:/Digital_IC_Diploma/System/ASYNC_FIFO/DF_sync.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/ASYNC_FIFO/DF_sync.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module DF_sync
+
+Top level modules:
+	DF_sync
+
+} {} {}} D:/Digital_IC_Diploma/System/UART_TX/FSM_TX.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/UART_TX/FSM_TX.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module FSM_TX
+
+Top level modules:
+	FSM_TX
+
+} {} {}} D:/Digital_IC_Diploma/System/CLK_DIV/CLK_DIV.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/CLK_DIV/CLK_DIV.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module CLK_DIV
+
+Top level modules:
+	CLK_DIV
+
+} {} {}} D:/Digital_IC_Diploma/System/UART_TX/Serializer.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/UART_TX/Serializer.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module Serializer
+
+Top level modules:
+	Serializer
+
+} {} {}} D:/Digital_IC_Diploma/System/RST_SYNC/RST_SYNC.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/RST_SYNC/RST_SYNC.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module RST_SYNC
+
+Top level modules:
+	RST_SYNC
+
+} {} {}} D:/Digital_IC_Diploma/System/REG_FILE/REG_File.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/REG_FILE/REG_File.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module REG_File
+
+Top level modules:
+	REG_File
+
+} {} {}} D:/Digital_IC_Diploma/System/UART_TX/Parity_Calc.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/UART_TX/Parity_Calc.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module Parity_Calc
+
+Top level modules:
+	Parity_Calc
+
+} {} {}} D:/Digital_IC_Diploma/System/UART_RX/UART_RX.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/UART_RX/UART_RX.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module UART_RX
+
+Top level modules:
+	UART_RX
+
+} {} {}} D:/Digital_IC_Diploma/System/ASYNC_FIFO/FIFO_MEM.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/ASYNC_FIFO/FIFO_MEM.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module FIFO_MEM
+
+Top level modules:
+	FIFO_MEM
+
+} {} {}} D:/Digital_IC_Diploma/System/DATA_SYNC/DATA_SYNC.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/DATA_SYNC/DATA_SYNC.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module DATA_SYNC
+
+Top level modules:
+	DATA_SYNC
+
+} {} {}} D:/Digital_IC_Diploma/System/CLK_GATE/CLK_GATE.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/CLK_GATE/CLK_GATE.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module CLK_GATE
+
+Top level modules:
+	CLK_GATE
+
+} {} {}} D:/Digital_IC_Diploma/System/ASYNC_FIFO/FIFO_WR.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/ASYNC_FIFO/FIFO_WR.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module FIFO_WR
+
+Top level modules:
+	FIFO_WR
+
+} {} {}} D:/Digital_IC_Diploma/System/UART_TX/UART_TX.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/UART_TX/UART_TX.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module UART_TX
+
+Top level modules:
+	UART_TX
+
+} {} {}} D:/Digital_IC_Diploma/System/UART_RX/STRT_CHECK.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/UART_RX/STRT_CHECK.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module STRT_CHECK
+
+Top level modules:
+	STRT_CHECK
+
+} {} {}} D:/Digital_IC_Diploma/System/UART_RX/STOP_CHECK.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/UART_RX/STOP_CHECK.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module STOP_CHECK
+
+Top level modules:
+	STOP_CHECK
+
+} {} {}} D:/Digital_IC_Diploma/System/UART_RX/DESERIALIZER.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/UART_RX/DESERIALIZER.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module DESERIALIZER
+
+Top level modules:
+	DESERIALIZER
+
+} {} {}} D:/Digital_IC_Diploma/System/UART_TX/MUX.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/UART_TX/MUX.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module MUX
+
+Top level modules:
+	MUX
+
+} {} {}} D:/Digital_IC_Diploma/System/UART_RX/DATA_SAMPLING.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/UART_RX/DATA_SAMPLING.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module DATA_SAMPLING
+
+Top level modules:
+	DATA_SAMPLING
+
+} {} {}} D:/Digital_IC_Diploma/System/SYS_TOP/SYS_TOP.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/SYS_TOP/SYS_TOP.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module SYSTEM_TOP
+
+Top level modules:
+	SYSTEM_TOP
+
+} {} {}} D:/Digital_IC_Diploma/System/ASYNC_FIFO/Async_FIFO.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/ASYNC_FIFO/Async_FIFO.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module Async_FIFO
+
+Top level modules:
+	Async_FIFO
+
+} {} {}} D:/Digital_IC_Diploma/System/ASYNC_FIFO/FIFO_RD.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/ASYNC_FIFO/FIFO_RD.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module FIFO_RD
+
+Top level modules:
+	FIFO_RD
+
+} {} {}} D:/Digital_IC_Diploma/System/SYS_TOP_tb/TOP_SYSTEM_TB.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/SYS_TOP_tb/TOP_SYSTEM_TB.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module SYSTEM_TOP_tb
+
+Top level modules:
+	SYSTEM_TOP_tb
+
+} {} {}} D:/Digital_IC_Diploma/System/UART_RX/PARITY_CHECK.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/UART_RX/PARITY_CHECK.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module PARITY_CHECK
+
+Top level modules:
+	PARITY_CHECK
+
+} {} {}} D:/Digital_IC_Diploma/System/UART_TOP/UART_TOP.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/UART_TOP/UART_TOP.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module UART_TOP
+
+Top level modules:
+	UART_TOP
+
+} {} {}} D:/Digital_IC_Diploma/System/UART_RX/FSM_RX.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/UART_RX/FSM_RX.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module FSM
+
+Top level modules:
+	FSM
+
+} {} {}} D:/Digital_IC_Diploma/System/MUX_CLKDIV/MUX_CLKDIV.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/MUX_CLKDIV/MUX_CLKDIV.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module MUX_CLKDIV
+
+Top level modules:
+	MUX_CLKDIV
+
+} {} {}} D:/Digital_IC_Diploma/System/ALU/ALU.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/ALU/ALU.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module ALU
+
+Top level modules:
+	ALU
+
+} {} {}} D:/Digital_IC_Diploma/System/PULSE_GEN/PULSE_GEN.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/PULSE_GEN/PULSE_GEN.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module PULSE_GEN
+
+Top level modules:
+	PULSE_GEN
+
+} {} {}} D:/Digital_IC_Diploma/System/SYS_CTRL/SYS_CTRL.v {1 {vlog -work work -stats=none D:/Digital_IC_Diploma/System/SYS_CTRL/SYS_CTRL.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module SYS_CTRL
+
+Top level modules:
+	SYS_CTRL
+
+} {} {}}
