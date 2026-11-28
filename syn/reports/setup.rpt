@@ -1,0 +1,398 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : SYSTEM_TOP
+Version: O-2018.06-SP1
+Date   : Thu Oct  8 06:40:22 2026
+****************************************
+
+Operating Conditions: scmetro_tsmc_cl013g_rvt_ss_1p08v_125c   Library: scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+Wire Load Model Mode: top
+
+  Startpoint: U_REG_File/Reg_File_reg[1][5]
+              (rising edge-triggered flip-flop clocked by REF_CLK)
+  Endpoint: U_ALU/ALU_OUT_reg[0]
+            (rising edge-triggered flip-flop clocked by ALU_CLK)
+  Path Group: ALU_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  SYSTEM_TOP         tsmc13_wl20           scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock REF_CLK (rise edge)                               0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_REG_File/Reg_File_reg[1][5]/CK (DFFRHQX8M)            0.00       0.00 r
+  U_REG_File/Reg_File_reg[1][5]/Q (DFFRHQX8M)             0.67       0.67 r
+  U_REG_File/REG1[5] (REG_File_WIDTH8_DEPTH8_ADDR4)       0.00       0.67 r
+  U_ALU/B[5] (ALU_ALU_FUN_WIDTH4_ALU_OUT_WIDTH16_ALU_IN_WIDTH8)
+                                                          0.00       0.67 r
+  U_ALU/div_60/b[5] (ALU_ALU_FUN_WIDTH4_ALU_OUT_WIDTH16_ALU_IN_WIDTH8_DW_div_uns_0)
+                                                          0.00       0.67 r
+  U_ALU/div_60/U2/Y (INVX4M)                              0.33       1.00 f
+  U_ALU/div_60/U39/Y (AND3X2M)                            0.45       1.46 f
+  U_ALU/div_60/U23/Y (AND2X12M)                           0.24       1.69 f
+  U_ALU/div_60/U11/Y (AND2X8M)                            0.18       1.88 f
+  U_ALU/div_60/U24/Y (MX2X8M)                             0.30       2.18 f
+  U_ALU/div_60/u_div/u_fa_PartRem_0_6_1/CO (ADDFX2M)      0.57       2.75 f
+  U_ALU/div_60/U10/Y (AND2X8M)                            0.24       2.99 f
+  U_ALU/div_60/U4/Y (MX2X4M)                              0.35       3.35 r
+  U_ALU/div_60/u_div/u_fa_PartRem_0_5_1/CO (ADDFHX4M)     0.46       3.81 r
+  U_ALU/div_60/u_div/u_fa_PartRem_0_5_2/CO (ADDFX2M)      0.38       4.18 r
+  U_ALU/div_60/U35/Y (CLKAND2X6M)                         0.37       4.56 r
+  U_ALU/div_60/U67/Y (CLKMX2X2M)                          0.53       5.08 f
+  U_ALU/div_60/u_div/u_fa_PartRem_0_4_1/CO (ADDFX2M)      0.65       5.74 f
+  U_ALU/div_60/u_div/u_fa_PartRem_0_4_2/CO (ADDFHX2M)     0.35       6.09 f
+  U_ALU/div_60/u_div/u_fa_PartRem_0_4_3/CO (ADDFX2M)      0.45       6.54 f
+  U_ALU/div_60/U37/Y (AND2X8M)                            0.27       6.81 f
+  U_ALU/div_60/U3/Y (MX2X3M)                              0.41       7.22 r
+  U_ALU/div_60/u_div/u_fa_PartRem_0_3_1/CO (ADDFHX4M)     0.47       7.69 r
+  U_ALU/div_60/u_div/u_fa_PartRem_0_3_2/CO (ADDFHX1M)     0.37       8.06 r
+  U_ALU/div_60/u_div/u_fa_PartRem_0_3_3/CO (ADDFX2M)      0.42       8.48 r
+  U_ALU/div_60/u_div/u_fa_PartRem_0_3_4/CO (ADDFX2M)      0.42       8.90 r
+  U_ALU/div_60/U21/Y (AND2X12M)                           0.29       9.19 r
+  U_ALU/div_60/U20/Y (MX2X4M)                             0.34       9.53 f
+  U_ALU/div_60/u_div/u_fa_PartRem_0_2_1/CO (ADDFHX4M)     0.42       9.95 f
+  U_ALU/div_60/u_div/u_fa_PartRem_0_2_2/CO (ADDFX2M)      0.43      10.39 f
+  U_ALU/div_60/u_div/u_fa_PartRem_0_2_3/CO (ADDFX2M)      0.46      10.84 f
+  U_ALU/div_60/u_div/u_fa_PartRem_0_2_4/CO (ADDFX2M)      0.46      11.30 f
+  U_ALU/div_60/u_div/u_fa_PartRem_0_2_5/CO (ADDFX2M)      0.47      11.77 f
+  U_ALU/div_60/U28/Y (AND2X12M)                           0.27      12.04 f
+  U_ALU/div_60/U25/Y (MX2X4M)                             0.31      12.35 f
+  U_ALU/div_60/u_div/u_fa_PartRem_0_1_1/CO (ADDFHX4M)     0.42      12.77 f
+  U_ALU/div_60/u_div/u_fa_PartRem_0_1_2/CO (ADDFX2M)      0.43      13.20 f
+  U_ALU/div_60/u_div/u_fa_PartRem_0_1_3/CO (ADDFX2M)      0.46      13.66 f
+  U_ALU/div_60/u_div/u_fa_PartRem_0_1_4/CO (ADDFX2M)      0.46      14.12 f
+  U_ALU/div_60/u_div/u_fa_PartRem_0_1_5/CO (ADDFX2M)      0.50      14.62 f
+  U_ALU/div_60/u_div/u_fa_PartRem_0_1_6/CO (ADDFHX8M)     0.32      14.93 f
+  U_ALU/div_60/U27/Y (CLKAND2X16M)                        0.15      15.09 f
+  U_ALU/div_60/U70/Y (CLKMX2X2M)                          0.31      15.40 f
+  U_ALU/div_60/u_div/u_fa_PartRem_0_0_1/CO (ADDFX2M)      0.60      16.00 f
+  U_ALU/div_60/u_div/u_fa_PartRem_0_0_2/CO (ADDFX2M)      0.46      16.46 f
+  U_ALU/div_60/u_div/u_fa_PartRem_0_0_3/CO (ADDFX2M)      0.46      16.92 f
+  U_ALU/div_60/u_div/u_fa_PartRem_0_0_4/CO (ADDFX2M)      0.46      17.37 f
+  U_ALU/div_60/u_div/u_fa_PartRem_0_0_5/CO (ADDFX2M)      0.46      17.83 f
+  U_ALU/div_60/u_div/u_fa_PartRem_0_0_6/CO (ADDFX2M)      0.47      18.30 f
+  U_ALU/div_60/u_div/u_fa_PartRem_0_0_7/CO (ADDFHX4M)     0.31      18.61 f
+  U_ALU/div_60/quotient[0] (ALU_ALU_FUN_WIDTH4_ALU_OUT_WIDTH16_ALU_IN_WIDTH8_DW_div_uns_0)
+                                                          0.00      18.61 f
+  U_ALU/U19/Y (AOI222X4M)                                 0.54      19.15 r
+  U_ALU/U18/Y (AOI2BB2X8M)                                0.30      19.45 r
+  U_ALU/U13/Y (NAND3X4M)                                  0.16      19.61 f
+  U_ALU/ALU_OUT_reg[0]/D (DFFRQX1M)                       0.00      19.61 f
+  data arrival time                                                 19.61
+
+  clock ALU_CLK (rise edge)                              20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.20      19.80
+  U_ALU/ALU_OUT_reg[0]/CK (DFFRQX1M)                      0.00      19.80 r
+  library setup time                                     -0.18      19.62
+  data required time                                                19.62
+  --------------------------------------------------------------------------
+  data required time                                                19.62
+  data arrival time                                                -19.61
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.01
+
+
+  Startpoint: RX_IN (input port clocked by UART_CLK)
+  Endpoint: U_UART_TOP/UART_RX_block/DATA_SAMPLING_U0/sampled_bit_reg
+            (rising edge-triggered flip-flop clocked by RX_CLK)
+  Path Group: INREG
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  SYSTEM_TOP         tsmc13_wl20           scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock UART_CLK (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                   54.26      54.26 r
+  RX_IN (in)                                              0.12      54.38 r
+  U6/Y (BUFX2M)                                           0.59      54.97 r
+  U_UART_TOP/RX_IN_S (UART_TOP_PRESCALE_WIDTH6_DATA_WIDTH8)
+                                                          0.00      54.97 r
+  U_UART_TOP/UART_RX_block/RX_IN (UART_RX_RX_OUT_WIDTH8_PRESCALE_WIDTH6)
+                                                          0.00      54.97 r
+  U_UART_TOP/UART_RX_block/DATA_SAMPLING_U0/rx_in (DATA_SAMPLING)
+                                                          0.00      54.97 r
+  U_UART_TOP/UART_RX_block/DATA_SAMPLING_U0/U16/Y (OA21X2M)
+                                                          0.37      55.34 r
+  U_UART_TOP/UART_RX_block/DATA_SAMPLING_U0/U15/Y (AOI21X2M)
+                                                          0.14      55.48 f
+  U_UART_TOP/UART_RX_block/DATA_SAMPLING_U0/U13/Y (OAI2BB2X1M)
+                                                          0.52      56.00 r
+  U_UART_TOP/UART_RX_block/DATA_SAMPLING_U0/sampled_bit_reg/D (DFFRX2M)
+                                                          0.00      56.00 r
+  data arrival time                                                 56.00
+
+  clock RX_CLK (rise edge)                              271.30     271.30
+  clock network delay (ideal)                             0.00     271.30
+  clock uncertainty                                      -0.20     271.10
+  U_UART_TOP/UART_RX_block/DATA_SAMPLING_U0/sampled_bit_reg/CK (DFFRX2M)
+                                                          0.00     271.10 r
+  library setup time                                     -0.33     270.77
+  data required time                                               270.77
+  --------------------------------------------------------------------------
+  data required time                                               270.77
+  data arrival time                                                -56.00
+  --------------------------------------------------------------------------
+  slack (MET)                                                      214.77
+
+
+  Startpoint: U_SYS_CTRL/current_state_reg[0]
+              (rising edge-triggered flip-flop clocked by REF_CLK)
+  Endpoint: U_REG_File/Reg_File_reg[0][7]
+            (rising edge-triggered flip-flop clocked by REF_CLK)
+  Path Group: REF_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  SYSTEM_TOP         tsmc13_wl20           scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock REF_CLK (rise edge)                               0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_SYS_CTRL/current_state_reg[0]/CK (DFFRQX2M)           0.00       0.00 r
+  U_SYS_CTRL/current_state_reg[0]/Q (DFFRQX2M)            1.02       1.02 r
+  U_SYS_CTRL/U78/Y (INVX4M)                               0.55       1.57 f
+  U_SYS_CTRL/U27/Y (NAND3X2M)                             0.62       2.19 r
+  U_SYS_CTRL/U26/Y (NOR3X6M)                              0.28       2.47 f
+  U_SYS_CTRL/U21/Y (INVX2M)                               0.66       3.13 r
+  U_SYS_CTRL/U10/Y (OAI221X1M)                            0.56       3.69 f
+  U_SYS_CTRL/U9/Y (BUFX2M)                                0.58       4.27 f
+  U_SYS_CTRL/Address_REG_file[0] (SYS_CTRL_BUS_WIDTH8_ADDR_WIDTH4_ALU_WIDTH16)
+                                                          0.00       4.27 f
+  U_REG_File/Address[0] (REG_File_WIDTH8_DEPTH8_ADDR4)
+                                                          0.00       4.27 f
+  U_REG_File/U84/Y (CLKBUFX3M)                            1.03       5.30 f
+  U_REG_File/U57/Y (INVX4M)                               1.12       6.42 r
+  U_REG_File/U58/Y (NAND3X2M)                             1.06       7.47 f
+  U_REG_File/U54/Y (BUFX4M)                               0.71       8.18 f
+  U_REG_File/U52/Y (OAI2BB2XLM)                           0.87       9.05 r
+  U_REG_File/Reg_File_reg[0][7]/D (DFFRQX4M)              0.00       9.05 r
+  data arrival time                                                  9.05
+
+  clock REF_CLK (rise edge)                              20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.20      19.80
+  U_REG_File/Reg_File_reg[0][7]/CK (DFFRQX4M)             0.00      19.80 r
+  library setup time                                     -0.44      19.36
+  data required time                                                19.36
+  --------------------------------------------------------------------------
+  data required time                                                19.36
+  data arrival time                                                 -9.05
+  --------------------------------------------------------------------------
+  slack (MET)                                                       10.31
+
+
+  Startpoint: U_UART_TOP/UART_TX_block/FSM_block/Current_State_reg[2]
+              (rising edge-triggered flip-flop clocked by TX_CLK)
+  Endpoint: TX_OUT (output port clocked by UART_CLK)
+  Path Group: REGOUT
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  SYSTEM_TOP         tsmc13_wl20           scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock TX_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TOP/UART_TX_block/FSM_block/Current_State_reg[2]/CK (DFFRQX1M)
+                                                          0.00       0.00 r
+  U_UART_TOP/UART_TX_block/FSM_block/Current_State_reg[2]/Q (DFFRQX1M)
+                                                          0.72       0.72 f
+  U_UART_TOP/UART_TX_block/FSM_block/U7/Y (INVX2M)        0.73       1.45 r
+  U_UART_TOP/UART_TX_block/FSM_block/U11/Y (NAND2X2M)     0.56       2.01 f
+  U_UART_TOP/UART_TX_block/FSM_block/U10/Y (OAI211X2M)
+                                                          0.35       2.36 r
+  U_UART_TOP/UART_TX_block/FSM_block/U8/Y (CLKXOR2X2M)
+                                                          0.56       2.92 f
+  U_UART_TOP/UART_TX_block/FSM_block/mux_sel[1] (FSM_TX)
+                                                          0.00       2.92 f
+  U_UART_TOP/UART_TX_block/MUX_block/mux_sel[1] (MUX)     0.00       2.92 f
+  U_UART_TOP/UART_TX_block/MUX_block/U4/Y (NOR2BX2M)      0.32       3.24 f
+  U_UART_TOP/UART_TX_block/MUX_block/U7/Y (OAI21X2M)      0.40       3.64 r
+  U_UART_TOP/UART_TX_block/MUX_block/U5/Y (CLKBUFX8M)     0.98       4.62 r
+  U_UART_TOP/UART_TX_block/MUX_block/tx_out (MUX)         0.00       4.62 r
+  U_UART_TOP/UART_TX_block/TX_OUT (UART_TX_TX_IN_WIDTH8)
+                                                          0.00       4.62 r
+  U_UART_TOP/TX_OUT_S (UART_TOP_PRESCALE_WIDTH6_DATA_WIDTH8)
+                                                          0.00       4.62 r
+  TX_OUT (out)                                            0.00       4.62 r
+  data arrival time                                                  4.62
+
+  clock UART_CLK (rise edge)                            271.30     271.30
+  clock network delay (ideal)                             0.00     271.30
+  clock uncertainty                                      -0.20     271.10
+  output external delay                                 -54.26     216.84
+  data required time                                               216.84
+  --------------------------------------------------------------------------
+  data required time                                               216.84
+  data arrival time                                                 -4.62
+  --------------------------------------------------------------------------
+  slack (MET)                                                      212.22
+
+
+  Startpoint: U_UART_TOP/UART_RX_block/EDGE_BIT_counter_U0/bit_cnt_reg[0]
+              (rising edge-triggered flip-flop clocked by RX_CLK)
+  Endpoint: U_UART_TOP/UART_RX_block/FSM_U0/current_state_reg[0]
+            (rising edge-triggered flip-flop clocked by RX_CLK)
+  Path Group: RX_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  SYSTEM_TOP         tsmc13_wl20           scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock RX_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TOP/UART_RX_block/EDGE_BIT_counter_U0/bit_cnt_reg[0]/CK (DFFRQX4M)
+                                                          0.00       0.00 r
+  U_UART_TOP/UART_RX_block/EDGE_BIT_counter_U0/bit_cnt_reg[0]/Q (DFFRQX4M)
+                                                          0.84       0.84 r
+  U_UART_TOP/UART_RX_block/EDGE_BIT_counter_U0/bit_cnt[0] (EDGE_BIT_counter)
+                                                          0.00       0.84 r
+  U_UART_TOP/UART_RX_block/FSM_U0/bit_cnt[0] (FSM)        0.00       0.84 r
+  U_UART_TOP/UART_RX_block/FSM_U0/U48/Y (CLKINVX1M)       0.65       1.49 f
+  U_UART_TOP/UART_RX_block/FSM_U0/U15/Y (NOR3X2M)         0.97       2.46 r
+  U_UART_TOP/UART_RX_block/FSM_U0/U16/Y (NAND2X1M)        0.94       3.40 f
+  U_UART_TOP/UART_RX_block/FSM_U0/U9/Y (MXI2XLM)          0.78       4.17 r
+  U_UART_TOP/UART_RX_block/FSM_U0/U47/Y (NOR2BX1M)        0.88       5.05 r
+  U_UART_TOP/UART_RX_block/FSM_U0/U12/Y (AOI22XLM)        0.69       5.75 f
+  U_UART_TOP/UART_RX_block/FSM_U0/U46/Y (OAI32X1M)        0.59       6.34 r
+  U_UART_TOP/UART_RX_block/FSM_U0/U42/Y (NAND3BX1M)       0.35       6.70 r
+  U_UART_TOP/UART_RX_block/FSM_U0/current_state_reg[0]/D (DFFRX2M)
+                                                          0.00       6.70 r
+  data arrival time                                                  6.70
+
+  clock RX_CLK (rise edge)                              271.30     271.30
+  clock network delay (ideal)                             0.00     271.30
+  clock uncertainty                                      -0.20     271.10
+  U_UART_TOP/UART_RX_block/FSM_U0/current_state_reg[0]/CK (DFFRX2M)
+                                                          0.00     271.10 r
+  library setup time                                     -0.30     270.80
+  data required time                                               270.80
+  --------------------------------------------------------------------------
+  data required time                                               270.80
+  data arrival time                                                 -6.70
+  --------------------------------------------------------------------------
+  slack (MET)                                                      264.10
+
+
+  Startpoint: U_ASYNC_FIFO/U2/r_bin_ptr_reg[1]
+              (rising edge-triggered flip-flop clocked by TX_CLK)
+  Endpoint: U_UART_TOP/UART_TX_block/parity_calc_block/par_bit_reg
+            (rising edge-triggered flip-flop clocked by TX_CLK)
+  Path Group: TX_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  SYSTEM_TOP         tsmc13_wl20           scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock TX_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_ASYNC_FIFO/U2/r_bin_ptr_reg[1]/CK (DFFRQX4M)          0.00       0.00 r
+  U_ASYNC_FIFO/U2/r_bin_ptr_reg[1]/Q (DFFRQX4M)           0.79       0.79 r
+  U_ASYNC_FIFO/U2/r_addr[1] (FIFO_RD)                     0.00       0.79 r
+  U_ASYNC_FIFO/U0/r_addr[1] (FIFO_MEM)                    0.00       0.79 r
+  U_ASYNC_FIFO/U0/U135/Y (INVX2M)                         0.35       1.14 f
+  U_ASYNC_FIFO/U0/U133/Y (NOR2X2M)                        0.62       1.76 r
+  U_ASYNC_FIFO/U0/U49/Y (BUFX4M)                          0.65       2.41 r
+  U_ASYNC_FIFO/U0/U152/Y (AO22X1M)                        0.40       2.81 r
+  U_ASYNC_FIFO/U0/U21/Y (AOI221X1M)                       0.23       3.04 f
+  U_ASYNC_FIFO/U0/U20/Y (OAI22X2M)                        0.75       3.79 r
+  U_ASYNC_FIFO/U0/rd_data[6] (FIFO_MEM)                   0.00       3.79 r
+  U_ASYNC_FIFO/RD_DATA[6] (Async_FIFO_DATA_BUS8)          0.00       3.79 r
+  U_UART_TOP/TX_IN_P[6] (UART_TOP_PRESCALE_WIDTH6_DATA_WIDTH8)
+                                                          0.00       3.79 r
+  U_UART_TOP/UART_TX_block/P_DATA[6] (UART_TX_TX_IN_WIDTH8)
+                                                          0.00       3.79 r
+  U_UART_TOP/UART_TX_block/parity_calc_block/p_data[6] (Parity_Calc)
+                                                          0.00       3.79 r
+  U_UART_TOP/UART_TX_block/parity_calc_block/U4/Y (XOR2XLM)
+                                                          0.75       4.54 r
+  U_UART_TOP/UART_TX_block/parity_calc_block/U3/Y (XOR3XLM)
+                                                          0.53       5.06 f
+  U_UART_TOP/UART_TX_block/parity_calc_block/U7/Y (XOR3XLM)
+                                                          0.80       5.87 f
+  U_UART_TOP/UART_TX_block/parity_calc_block/U5/Y (OAI2BB2X1M)
+                                                          0.54       6.41 r
+  U_UART_TOP/UART_TX_block/parity_calc_block/par_bit_reg/D (DFFRQX1M)
+                                                          0.00       6.41 r
+  data arrival time                                                  6.41
+
+  clock TX_CLK (rise edge)                             8681.47    8681.47
+  clock network delay (ideal)                             0.00    8681.47
+  clock uncertainty                                      -0.20    8681.27
+  U_UART_TOP/UART_TX_block/parity_calc_block/par_bit_reg/CK (DFFRQX1M)
+                                                          0.00    8681.27 r
+  library setup time                                     -0.41    8680.86
+  data required time                                              8680.86
+  --------------------------------------------------------------------------
+  data required time                                              8680.86
+  data arrival time                                                 -6.41
+  --------------------------------------------------------------------------
+  slack (MET)                                                     8674.45
+
+
+  Startpoint: UART_TX_CLK_DIV/counter_reg[0]
+              (rising edge-triggered flip-flop clocked by UART_CLK)
+  Endpoint: UART_TX_CLK_DIV/counter_reg[0]
+            (rising edge-triggered flip-flop clocked by UART_CLK)
+  Path Group: UART_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  SYSTEM_TOP         tsmc13_wl20           scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock UART_CLK (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  UART_TX_CLK_DIV/counter_reg[0]/CK (DFFRQX2M)            0.00       0.00 r
+  UART_TX_CLK_DIV/counter_reg[0]/Q (DFFRQX2M)             0.83       0.83 r
+  UART_TX_CLK_DIV/U50/Y (CLKINVX1M)                       0.62       1.45 f
+  UART_TX_CLK_DIV/U49/Y (XNOR2X1M)                        0.49       1.93 f
+  UART_TX_CLK_DIV/U45/Y (NOR4X1M)                         0.77       2.70 r
+  UART_TX_CLK_DIV/U44/Y (CLKNAND2X2M)                     0.63       3.33 f
+  UART_TX_CLK_DIV/U43/Y (CLKINVX1M)                       0.65       3.97 r
+  UART_TX_CLK_DIV/U29/Y (CLKNAND2X2M)                     0.60       4.58 f
+  UART_TX_CLK_DIV/U28/Y (CLKNAND2X2M)                     0.56       5.14 r
+  UART_TX_CLK_DIV/U26/Y (AND3X1M)                         0.59       5.73 r
+  UART_TX_CLK_DIV/U20/Y (AOI21X1M)                        0.28       6.01 f
+  UART_TX_CLK_DIV/U13/Y (OAI21XLM)                        0.46       6.47 r
+  UART_TX_CLK_DIV/counter_reg[0]/D (DFFRQX2M)             0.00       6.47 r
+  data arrival time                                                  6.47
+
+  clock UART_CLK (rise edge)                            271.30     271.30
+  clock network delay (ideal)                             0.00     271.30
+  clock uncertainty                                      -0.20     271.10
+  UART_TX_CLK_DIV/counter_reg[0]/CK (DFFRQX2M)            0.00     271.10 r
+  library setup time                                     -0.36     270.74
+  data required time                                               270.74
+  --------------------------------------------------------------------------
+  data required time                                               270.74
+  data arrival time                                                 -6.47
+  --------------------------------------------------------------------------
+  slack (MET)                                                      264.27
+
+
+1

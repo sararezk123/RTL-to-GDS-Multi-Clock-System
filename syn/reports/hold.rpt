@@ -1,0 +1,277 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay min
+        -max_paths 1
+Design : SYSTEM_TOP
+Version: O-2018.06-SP1
+Date   : Thu Oct  8 06:40:22 2026
+****************************************
+
+Operating Conditions: scmetro_tsmc_cl013g_rvt_ff_1p32v_m40c   Library: scmetro_tsmc_cl013g_rvt_ff_1p32v_m40c
+Wire Load Model Mode: top
+
+  Startpoint: U_ALU/OUT_VALID_reg
+              (rising edge-triggered flip-flop clocked by ALU_CLK)
+  Endpoint: U_ALU/OUT_VALID_reg
+            (rising edge-triggered flip-flop clocked by ALU_CLK)
+  Path Group: ALU_CLK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  SYSTEM_TOP         tsmc13_wl20           scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock ALU_CLK (rise edge)                0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U_ALU/OUT_VALID_reg/CK (DFFRQX2M)        0.00       0.00 r
+  U_ALU/OUT_VALID_reg/Q (DFFRQX2M)         0.60       0.60 f
+  U_ALU/U174/Y (OAI2BB2X1M)                0.40       1.00 f
+  U_ALU/OUT_VALID_reg/D (DFFRQX2M)         0.00       1.00 f
+  data arrival time                                   1.00
+
+  clock ALU_CLK (rise edge)                0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.10       0.10
+  U_ALU/OUT_VALID_reg/CK (DFFRQX2M)        0.00       0.10 r
+  library hold time                       -0.07       0.03
+  data required time                                  0.03
+  -----------------------------------------------------------
+  data required time                                  0.03
+  data arrival time                                  -1.00
+  -----------------------------------------------------------
+  slack (MET)                                         0.97
+
+
+  Startpoint: RX_IN (input port clocked by UART_CLK)
+  Endpoint: U_UART_TOP/UART_RX_block/DATA_SAMPLING_U0/sample_2_reg
+            (rising edge-triggered flip-flop clocked by RX_CLK)
+  Path Group: INREG
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  SYSTEM_TOP         tsmc13_wl20           scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock UART_CLK (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                   54.26      54.26 f
+  RX_IN (in)                                              0.08      54.34 f
+  U6/Y (BUFX2M)                                           0.40      54.74 f
+  U_UART_TOP/RX_IN_S (UART_TOP_PRESCALE_WIDTH6_DATA_WIDTH8)
+                                                          0.00      54.74 f
+  U_UART_TOP/UART_RX_block/RX_IN (UART_RX_RX_OUT_WIDTH8_PRESCALE_WIDTH6)
+                                                          0.00      54.74 f
+  U_UART_TOP/UART_RX_block/DATA_SAMPLING_U0/rx_in (DATA_SAMPLING)
+                                                          0.00      54.74 f
+  U_UART_TOP/UART_RX_block/DATA_SAMPLING_U0/U7/Y (INVX2M)
+                                                          0.37      55.11 r
+  U_UART_TOP/UART_RX_block/DATA_SAMPLING_U0/U11/Y (OAI2BB2X1M)
+                                                          0.32      55.43 f
+  U_UART_TOP/UART_RX_block/DATA_SAMPLING_U0/sample_2_reg/D (DFFRQX1M)
+                                                          0.00      55.43 f
+  data arrival time                                                 55.43
+
+  clock RX_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  U_UART_TOP/UART_RX_block/DATA_SAMPLING_U0/sample_2_reg/CK (DFFRQX1M)
+                                                          0.00       0.10 r
+  library hold time                                      -0.05       0.05
+  data required time                                                 0.05
+  --------------------------------------------------------------------------
+  data required time                                                 0.05
+  data arrival time                                                -55.43
+  --------------------------------------------------------------------------
+  slack (MET)                                                       55.38
+
+
+  Startpoint: SYS_RST_SYNC/SYNC_FF_reg[0]/CK
+              (internal path startpoint clocked by REF_CLK)
+  Endpoint: SYS_RST_SYNC/SYNC_FF_reg[1]
+            (rising edge-triggered flip-flop clocked by REF_CLK)
+  Path Group: REF_CLK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  SYSTEM_TOP         tsmc13_wl20           scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock REF_CLK (rise edge)                               0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.00       0.00 r
+  SYS_RST_SYNC/SYNC_FF_reg[0]/CK (DFFRQX2M)               0.00       0.00 r
+  SYS_RST_SYNC/SYNC_FF_reg[0]/Q (DFFRQX2M)                0.54       0.54 f
+  SYS_RST_SYNC/SYNC_FF_reg[1]/D (DFFRQX2M)                0.00       0.54 f
+  data arrival time                                                  0.54
+
+  clock REF_CLK (rise edge)                               0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  SYS_RST_SYNC/SYNC_FF_reg[1]/CK (DFFRQX2M)               0.00       0.10 r
+  library hold time                                      -0.04       0.06
+  data required time                                                 0.06
+  --------------------------------------------------------------------------
+  data required time                                                 0.06
+  data arrival time                                                 -0.54
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.48
+
+
+  Startpoint: U_UART_TOP/UART_RX_block/PARITY_CHECK_U0/parity_err_reg
+              (rising edge-triggered flip-flop clocked by RX_CLK)
+  Endpoint: PAR_ERR (output port clocked by UART_CLK)
+  Path Group: REGOUT
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  SYSTEM_TOP         tsmc13_wl20           scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock RX_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TOP/UART_RX_block/PARITY_CHECK_U0/parity_err_reg/CK (DFFRQX2M)
+                                                          0.00       0.00 r
+  U_UART_TOP/UART_RX_block/PARITY_CHECK_U0/parity_err_reg/Q (DFFRQX2M)
+                                                          0.53       0.53 f
+  U_UART_TOP/UART_RX_block/PARITY_CHECK_U0/U2/Y (INVXLM)
+                                                          0.48       1.01 r
+  U_UART_TOP/UART_RX_block/PARITY_CHECK_U0/U3/Y (INVX8M)
+                                                          0.60       1.61 f
+  U_UART_TOP/UART_RX_block/PARITY_CHECK_U0/parity_err (PARITY_CHECK)
+                                                          0.00       1.61 f
+  U_UART_TOP/UART_RX_block/PARITY_ERR (UART_RX_RX_OUT_WIDTH8_PRESCALE_WIDTH6)
+                                                          0.00       1.61 f
+  U_UART_TOP/PARITY_ERR (UART_TOP_PRESCALE_WIDTH6_DATA_WIDTH8)
+                                                          0.00       1.61 f
+  PAR_ERR (out)                                           0.00       1.61 f
+  data arrival time                                                  1.61
+
+  clock UART_CLK (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  output external delay                                 -54.26     -54.16
+  data required time                                               -54.16
+  --------------------------------------------------------------------------
+  data required time                                               -54.16
+  data arrival time                                                 -1.61
+  --------------------------------------------------------------------------
+  slack (MET)                                                       55.77
+
+
+  Startpoint: U_UART_TOP/UART_RX_block/EDGE_BIT_counter_U0/bit_cnt_reg[3]
+              (rising edge-triggered flip-flop clocked by RX_CLK)
+  Endpoint: U_UART_TOP/UART_RX_block/EDGE_BIT_counter_U0/bit_cnt_reg[3]
+            (rising edge-triggered flip-flop clocked by RX_CLK)
+  Path Group: RX_CLK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  SYSTEM_TOP         tsmc13_wl20           scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock RX_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TOP/UART_RX_block/EDGE_BIT_counter_U0/bit_cnt_reg[3]/CK (DFFRX2M)
+                                                          0.00       0.00 r
+  U_UART_TOP/UART_RX_block/EDGE_BIT_counter_U0/bit_cnt_reg[3]/QN (DFFRX2M)
+                                                          0.57       0.57 r
+  U_UART_TOP/UART_RX_block/EDGE_BIT_counter_U0/U20/Y (OAI32X1M)
+                                                          0.28       0.85 f
+  U_UART_TOP/UART_RX_block/EDGE_BIT_counter_U0/bit_cnt_reg[3]/D (DFFRX2M)
+                                                          0.00       0.85 f
+  data arrival time                                                  0.85
+
+  clock RX_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  U_UART_TOP/UART_RX_block/EDGE_BIT_counter_U0/bit_cnt_reg[3]/CK (DFFRX2M)
+                                                          0.00       0.10 r
+  library hold time                                      -0.06       0.04
+  data required time                                                 0.04
+  --------------------------------------------------------------------------
+  data required time                                                 0.04
+  data arrival time                                                 -0.85
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.81
+
+
+  Startpoint: U_ASYNC_FIFO/sync_w2r/sync_ff_reg[0]
+              (rising edge-triggered flip-flop clocked by TX_CLK)
+  Endpoint: U_ASYNC_FIFO/sync_w2r/ptr_out_reg[0]
+            (rising edge-triggered flip-flop clocked by TX_CLK)
+  Path Group: TX_CLK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  SYSTEM_TOP         tsmc13_wl20           scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock TX_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_ASYNC_FIFO/sync_w2r/sync_ff_reg[0]/CK (DFFRQX1M)      0.00       0.00 r
+  U_ASYNC_FIFO/sync_w2r/sync_ff_reg[0]/Q (DFFRQX1M)       0.60       0.60 f
+  U_ASYNC_FIFO/sync_w2r/ptr_out_reg[0]/D (DFFRQX1M)       0.00       0.60 f
+  data arrival time                                                  0.60
+
+  clock TX_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  U_ASYNC_FIFO/sync_w2r/ptr_out_reg[0]/CK (DFFRQX1M)      0.00       0.10 r
+  library hold time                                      -0.04       0.06
+  data required time                                                 0.06
+  --------------------------------------------------------------------------
+  data required time                                                 0.06
+  data arrival time                                                 -0.60
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.54
+
+
+  Startpoint: UART_RST_SYNC/SYNC_FF_reg[0]/CK
+              (internal path startpoint clocked by UART_CLK)
+  Endpoint: UART_RST_SYNC/SYNC_FF_reg[1]
+            (rising edge-triggered flip-flop clocked by UART_CLK)
+  Path Group: UART_CLK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  SYSTEM_TOP         tsmc13_wl20           scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock UART_CLK (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.00       0.00 r
+  UART_RST_SYNC/SYNC_FF_reg[0]/CK (DFFRQX2M)              0.00       0.00 r
+  UART_RST_SYNC/SYNC_FF_reg[0]/Q (DFFRQX2M)               0.54       0.54 f
+  UART_RST_SYNC/SYNC_FF_reg[1]/D (DFFRQX2M)               0.00       0.54 f
+  data arrival time                                                  0.54
+
+  clock UART_CLK (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  UART_RST_SYNC/SYNC_FF_reg[1]/CK (DFFRQX2M)              0.00       0.10 r
+  library hold time                                      -0.04       0.06
+  data required time                                                 0.06
+  --------------------------------------------------------------------------
+  data required time                                                 0.06
+  data arrival time                                                 -0.54
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.48
+
+
+1

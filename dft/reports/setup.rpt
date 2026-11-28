@@ -1,0 +1,60 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : SYSTEM_TOP
+Version: O-2018.06-SP1
+Date   : Fri Oct  9 01:18:40 2026
+****************************************
+
+Operating Conditions: scmetro_tsmc_cl013g_rvt_ss_1p08v_125c   Library: scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+Wire Load Model Mode: top
+
+  Startpoint: SE (input port clocked by DFTCLK)
+  Endpoint: U_REG_File/RdData_reg[2]
+            (rising edge-triggered flip-flop clocked by DFTCLK)
+  Path Group: DFTCLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  SYSTEM_TOP         tsmc13_wl20           scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock DFTCLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  200.00     200.00 r
+  SE (in)                                                 0.79     200.79 r
+  U34/Y (DLY1X1M)                                         0.89     201.68 r
+  U35/Y (DLY1X1M)                                         1.09     202.76 r
+  U30/Y (DLY1X1M)                                         0.69     203.45 r
+  U40/Y (DLY1X1M)                                         0.89     204.34 r
+  U_REG_File/test_se (REG_File_WIDTH8_DEPTH8_ADDR4_test_1)
+                                                          0.00     204.34 r
+  U_REG_File/U259/Y (DLY1X1M)                             0.90     205.24 r
+  U_REG_File/U254/Y (DLY1X1M)                             1.09     206.33 r
+  U_REG_File/U262/Y (DLY1X1M)                             0.90     207.23 r
+  U_REG_File/U239/Y (DLY1X1M)                             0.91     208.14 r
+  U_REG_File/U268/Y (DLY1X1M)                             0.90     209.04 r
+  U_REG_File/U269/Y (DLY1X1M)                             0.91     209.95 r
+  U_REG_File/U251/Y (DLY1X1M)                             0.92     210.87 r
+  U_REG_File/RdData_reg[2]/SE (SDFFRQX2M)                 0.00     210.87 r
+  data arrival time                                                210.87
+
+  clock DFTCLK (rise edge)                             1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U_REG_File/RdData_reg[2]/CK (SDFFRQX2M)                 0.00     999.97 r
+  library setup time                                     -0.62     999.36
+  data required time                                               999.36
+  --------------------------------------------------------------------------
+  data required time                                               999.36
+  data arrival time                                               -210.87
+  --------------------------------------------------------------------------
+  slack (MET)                                                      788.49
+
+
+1
