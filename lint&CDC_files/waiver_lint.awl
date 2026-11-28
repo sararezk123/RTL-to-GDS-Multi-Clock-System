@@ -1,0 +1,6 @@
+waive -du {  {CLK_GATE}  }  -msg {Latch inferred for signal 'latch_out' in module 'CLK_GATE'}  -rule {  {InferLatch}  }  -comment {clock gating will replaced with ICG}  -exact 
+waive -du {  {CLK_GATE}  }  -msg {Latch inferred for signal 'latch_out' in module 'CLK_GATE'}  -rule {  {InferLatch}  }  -comment {clock gating will replaced with ICG}  -exact 
+waive -msg {Enable pin EN on Flop SYSTEM_TOP.UART_TX_CLK_DIV.counter[0] (master RTL_FDCE) is always enabled (tied high)(connected to SYSTEM_TOP.CLK_DIV_EN)}  -rule {  {FlopEConst}  }  -comment {CLK_DIV enable is always tied high by design}  -exact 
+waive -msg {Enable pin EN on Flop SYSTEM_TOP.UART_TX_CLK_DIV.counter[0] (master RTL_FDCE) is always enabled (tied high)(connected to SYSTEM_TOP.CLK_DIV_EN)}  -rule {  {FlopEConst}  }  -comment {CLK_DIV enable is always tied high by design}  -exact 
+waive -rule {  {STARC05-1.4.3.4}  }  -comment {CLK_DIV is a toggle-based clock divider; div_clk is read by its own toggle logic and drives the divided clock output}  -exact 
+waive -rule {  {STARC05-1.4.3.4}  }  -comment {CLK_DIV is a toggle-based clock divider; div_clk is read by its own toggle logic and drives the divided clock output}  -exact 
